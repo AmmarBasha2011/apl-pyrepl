@@ -1,0 +1,20 @@
+{
+  "name": "pyrepl",
+  "package": "pyrepl",
+  "version": "1.0.0",
+  "title": "مكتبة pyrepl — مكتبة pyrepl للغة APL للغة APL",
+  "description": "مكتبة pyrepl للغة APL. كلمات عربية للغة APL تلف حزمة pyrepl.",
+  "entry": "pyrepl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyrepl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyrepl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyrepl"
+}
